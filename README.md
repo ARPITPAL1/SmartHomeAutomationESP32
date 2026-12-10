@@ -40,7 +40,7 @@ Say **"Hi ESP"** first, wait for `SPEAK COMMAND...` on the LCD, then speak any o
 
 | Mode | Voice Commands | RGB Lighting | 5V Fan (`GPIO 17`) |
 |---|---|---|---|
-| **STUDY** | "Start reading " | Cool White `(220, 240, 255)` @ `255` | ON (`100%`) |
+| **STUDY** | `"Start reading "` | Cool White `(220, 240, 255)` @ `255` | ON (`100%`) |
 | **MOVIE** | `"watch movie"`, `"movie mode"` | Dim Purple `(70, 0, 180)` @ `90` | ON (`100%`) |
 | **NIGHT** | `"night light"`, `"night mode"` | Warm Amber `(255, 90, 10)` @ `45` | OFF |
 | **NORMAL** | `"normal light"`, `"normal mode"` | Warm White `(255, 220, 170)` @ `180` | ON (`100%`) |
